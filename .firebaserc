@@ -1,3 +1,5 @@
 {
-  "projects": {}
+  "projects": {
+    "default": "mobility-analysis-88-48023"
+  }
 }

@@ -41,6 +41,6 @@ jobs:
           repoToken: '${{ secrets.GITHUB_TOKEN }}'
           firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT }}'
           channelId: live
-          projectId: your-firebase-project-id
+          projectId: mobility-analysis-88-48023
           # If your public/dist and firebase.json are inside "Mobility - Analysis", specify it here:
           entryPoint: './Mobility - Analysis'
