@@ -1,0 +1,758 @@
+
+=================== SHEET: Assumptions ===================
+Cell A1: ConstValue=Assumptions to be made
+Cell A2: ConstValue=PART-I - Inbound Traffic (From outside to outer parking)
+Cell A3: ConstValue=1
+Cell B3: ConstValue=Whether to Plan Nashik and Trimbakeshwar together or individual?
+Cell B4: ConstValue=It is expected that all the pilgrims  visiting Nashik will also visit Trimbak? Or there will be a difference in footfall.
+Cell B5: ConstValue=Nashik-Trimbak ratio on a peak day based on 2015 data (Screenshot on the right)
+Cell C5: ConstValue=2 days, 12:40:00
+Cell A6: ConstValue=2
+Cell B6: ConstValue=Total Footfall
+Cell C6: ConstValue=80000000
+Cell D6: ConstValue=8 cr
+Cell A7: ConstValue=3
+Cell B7: ConstValue=Peak load factor
+Cell C7: ConstValue=0.1
+Cell A8: ConstValue=4
+Cell B8: ConstValue=Total footfall including PL
+Cell C8: Formula==(1+C7)*C6 | Value=88000000
+Cell D8: ConstValue=8.8 cr
+Cell A9: ConstValue=5
+Cell B9: ConstValue=Peak Day Footfall ( in %)
+Cell C9: ConstValue=0.17
+Cell A10: ConstValue=6
+Cell B10: ConstValue=Total Peak day footfall
+Cell C10: Formula==C8*C9 | Value=14960000.000000002
+Cell D10: ConstValue=1.65 cr.
+Cell E10: ConstValue=Trimbak - 80L
+Cell B11: ConstValue=Design to be done based on peak day footfall and the below demonstration for Nashik only
+Cell A12: ConstValue=7
+Cell B12: ConstValue=Modal Split
+Cell C12: ConstValue=Percentage
+Cell D12: ConstValue=Number of People
+Cell E12: ConstValue=Vehicle Capacity
+Cell F12: ConstValue=Number of vehicles
+Cell B13: ConstValue=Train 
+(To be discussed , expected to be below this due to presence of one line)
+Cell C13: ConstValue=0.1
+Cell D13: Formula==$C$10*C13 | Value=1496000.0000000002
+Cell E13: ConstValue=6000
+Cell F13: Formula==D13/E13 | Value=249.33333333333337
+Cell B14: ConstValue=Air
+Cell C14: ConstValue=0.001
+Cell D14: Formula==$C$10*C14 | Value=14960.000000000002
+Cell E14: ConstValue=150
+Cell F14: Formula==D14/E14 | Value=99.73333333333335
+Cell B15: ConstValue=Buses
+Cell C15: ConstValue=0.365
+Cell D15: Formula==$C$10*C15 | Value=5460400.000000001
+Cell E15: ConstValue=50
+Cell F15: Formula==D15/E15 | Value=109208.00000000001
+Cell B16: ConstValue=Cars
+Cell C16: ConstValue=0.444
+Cell D16: Formula==$C$10*C16 | Value=6642240.000000001
+Cell E16: ConstValue=6
+Cell F16: Formula==D16/E16 | Value=1107040.0000000002
+Cell B17: ConstValue=2W
+Cell C17: ConstValue=0.05
+Cell D17: Formula==$C$10*C17 | Value=748000.0000000001
+Cell E17: ConstValue=2
+Cell F17: Formula==D17/E17 | Value=374000.00000000006
+Cell B18: ConstValue=Walk (People from neighboring areas - Tonga, bullock cart, pad yatra, palki etc.)
+Cell C18: ConstValue=0.04
+Cell D18: Formula==$C$10*C18 | Value=598400.0000000001
+Cell E18: ConstValue=1
+Cell F18: Formula==D18/E18 | Value=598400.0000000001
+Cell B19: ConstValue=Total
+Cell C19: Formula==SUM(C13:C18) | Value=1
+Cell D19: Formula==SUM(D13:D18) | Value=14960000.000000002
+Cell E19: ConstValue=-
+Cell F19: Formula==SUM(F13:F18)-F18 | Value=1590597.066666667
+Cell A21: ConstValue=8
+Cell B21: ConstValue=No. of Operational Hours
+Cell C21: ConstValue=16
+Cell D21: ConstValue=Hrs (Typically for how much duration the Mela operates in a day)
+Cell A22: ConstValue=9
+Cell B22: ConstValue=Arrival Window/Dwell Time
+Cell C22: ConstValue=8
+Cell D22: ConstValue=Hrs (Stay Duration: Typical for day-visitors who arrive in morning and depart post ritual.)
+Cell A23: ConstValue=10
+Cell B23: ConstValue=Dwell/Turnaround time
+Cell C23: ConstValue=8
+Cell A24: ConstValue=11
+Cell B24: ConstValue=Peak Hour Share
+Cell C24: Formula==(C10/C21)*(1/C10)*1 | Value=0.06249999999999999
+Cell D24: ConstValue=Daily Capacity = Numbers of operational hours X Hourly flow X Surge Factor@1.25
+Cell A25: ConstValue=12
+Cell B25: ConstValue=Concurrent pilgrims
+Cell C25: Formula==#REF! | Value=#REF!
+Cell D25: ConstValue=people at a time in the city
+Cell A26: ConstValue=PART-II - Internal Traffic (From Outer Parking to Inner Parking/Drop off)
+Cell A28: ConstValue=13
+Cell B28: ConstValue=Modal Split
+Cell C28: ConstValue=Percentage
+Cell D28: ConstValue=Number of People
+Cell E28: ConstValue=Vehicle Capacity
+Cell F28: ConstValue=Number of vehicles
+Cell B29: ConstValue=Shuttle buses
+Cell C29: ConstValue=0.5
+Cell D29: Formula==C29*$C$10 | Value=7480000.000000001
+Cell E29: Formula==E15 | Value=50
+Cell F29: Formula==D29/E29 | Value=149600.00000000003
+Cell B30: ConstValue=Autos/Erickshaws
+Cell C30: ConstValue=0.15
+Cell D30: Formula==C30*$C$10 | Value=2244000
+Cell E30: ConstValue=3
+Cell F30: Formula==D30/E30 | Value=748000
+Cell B31: ConstValue=Taxis/Cars
+Cell C31: ConstValue=0.1
+Cell D31: Formula==C31*$C$10 | Value=1496000.0000000002
+Cell E31: Formula==E16 | Value=6
+Cell F31: Formula==D31/E31 | Value=249333.33333333337
+Cell B32: ConstValue=2W - Taxi
+Cell C32: ConstValue=0.11
+Cell D32: Formula==C32*$C$10 | Value=1645600.0000000002
+Cell E32: Formula==E17 | Value=2
+Cell F32: Formula==D32/E32 | Value=822800.0000000001
+Cell B33: ConstValue=Pedestrians
+Cell C33: ConstValue=0.12
+Cell D33: Formula==C33*$C$10 | Value=1795200.0000000002
+Cell E33: Formula==E18 | Value=1
+Cell F33: Formula==D33/E33 | Value=1795200.0000000002
+Cell B34: ConstValue=Others/Misc.
+Cell C34: ConstValue=0.02
+Cell D34: Formula==C34*$C$10 | Value=299200.00000000006
+Cell E34: Formula==E31 | Value=6
+Cell F34: Formula==D34/E34 | Value=49866.66666666668
+Cell B35: ConstValue=Total
+Cell C35: Formula==SUM(C29:C34) | Value=1
+Cell D35: Formula==SUM(D29:D34) | Value=14960000
+Cell E35: ConstValue=-
+Cell F35: Formula==SUM(F29:F34)-F33 | Value=2019600.0000000002
+Cell A37: ConstValue=14
+Cell B37: ConstValue=Concurrent vehicle presence
+Cell C37: ConstValue=Concurrent time (Hrs)
+Cell B38: ConstValue=Shuttle buses
+Cell C38: ConstValue=2
+Cell F38: Formula==16/C38 | Value=8
+Cell G38: ConstValue=km/hr
+Cell B39: ConstValue=Autos/Erickshaws
+Cell C39: ConstValue=1.5
+Cell B40: ConstValue=Taxis/Cars
+Cell C40: ConstValue=1.5
+Cell B41: ConstValue=2W
+Cell C41: ConstValue=1.5
+Cell B42: ConstValue=Pedestrians
+Cell C42: ConstValue=-
+Cell B43: ConstValue=Others/Misc.
+Cell C43: ConstValue=1
+Cell A44: ConstValue=PART-III - Resident's Traffic
+Cell A46: ConstValue=13
+Cell B46: ConstValue=Nashik City Population
+Cell C46: ConstValue=2300000
+Cell A47: ConstValue=14
+Cell B47: ConstValue=Resident's Trip Rate
+Cell C47: ConstValue=1.29
+Cell D47: ConstValue=As per CMP Nashik, 2017
+Cell A48: ConstValue=15
+Cell B48: ConstValue=Reducing factor on a peak day
+Cell C48: ConstValue=0.4
+Cell A49: ConstValue=16
+Cell B49: ConstValue=Total Trips
+Cell C49: Formula==(C46*C47)*C48 | Value=1186800
+Cell B50: ConstValue=Operational hours
+Cell C50: ConstValue=14
+Cell D50: ConstValue=Morning 7:00 AM to 9 PM
+Cell B51: ConstValue=Peak hour
+Cell C51: Formula==(C49/C50)/C49 | Value=0.07142857142857142
+Cell A52: ConstValue=18
+Cell B52: ConstValue=Mode
+Cell C52: ConstValue=Percentage
+Cell D52: ConstValue=Number of People
+Cell E52: ConstValue=Number of vehicles
+Cell F52: ConstValue=Assumptions
+Cell B53: ConstValue=Buses
+Cell C53: ConstValue=0
+Cell D53: Formula==$C$49*C53 | Value=0
+Cell E53: Formula==D53/E15 | Value=0
+Cell F53: ConstValue=Unlikely that any resident will use shuttles for movement on a peak day
+Cell B54: ConstValue=2W
+Cell C54: ConstValue=0.54
+Cell D54: Formula==$C$49*C54 | Value=640872
+Cell E54: Formula==D54/E17 | Value=320436
+Cell F54: ConstValue=Most common personal mode in Nashik (75% of vehicle ownership). Residents and volunteers rely on 2W for short intra-city trips when public transport is suspended
+Cell B55: ConstValue=Autos/Erickshaws
+Cell C55: ConstValue=0.27
+Cell D55: Formula==$C$49*C55 | Value=320436
+Cell E55: Formula==D55/E30 | Value=106812
+Cell F55: ConstValue=Flexible, easily available mode replacing regular buses. High use for feeder movement between colonies, parking areas, and local markets.
+Cell B56: ConstValue=Cars/Taxis
+Cell C56: ConstValue=0.06
+Cell D56: Formula==$C$49*C56 | Value=71208
+Cell E56: Formula==D56/E16 | Value=11868
+Cell F56: ConstValue=Minimal due to parking restrictions and congestion control near core zones. Used mainly by officials, staff, and emergency services.
+Cell B57: ConstValue=walk
+Cell C57: ConstValue=0.11
+Cell D57: Formula==$C$49*C57 | Value=130548
+Cell E57: Formula==D57/E18 | Value=130548
+Cell F57: ConstValue=Increased share because many residents avoid vehicles near restricted areas and prefer walking for short, intra-ward access.
+Cell B58: ConstValue=Others
+Cell C58: ConstValue=0.02
+Cell D58: Formula==$C$49*C58 | Value=23736
+Cell E58: Formula==D58/E16 | Value=3956
+Cell F58: ConstValue=Essential movement for sanitation, police, medical, and supply vehicles retained within city limits.
+Cell A60: ConstValue=19
+Cell B60: ConstValue=Concurrent vehicle presence
+Cell C60: ConstValue=Concurrent time (Hrs)
+Cell B61: ConstValue=Autos/Erickshaws
+Cell C61: ConstValue=2
+Cell B62: ConstValue=Taxis/Cars
+Cell C62: ConstValue=2
+Cell B63: ConstValue=2W
+Cell C63: ConstValue=2
+Cell B64: ConstValue=Pedestrains
+Cell C64: ConstValue=-
+Cell B65: ConstValue=Others/Misc.
+Cell C65: ConstValue=1
+Cell A67: ConstValue=20
+Cell B67: ConstValue=Parked (long-stay) vs Circulating (in movement)
+Cell B68: ConstValue=Assuming resident parked vehicle at a time
+Cell C68: ConstValue=0.3
+Cell D68: ConstValue=Where would resident park their vehicles?
+Cell B69: ConstValue=Assuming Pilgrim's vehicle parked at a time
+Cell C69: ConstValue=0.1
+Cell A71: ConstValue=Ghat Area - Capacity
+Cell A72: ConstValue=21
+Cell B72: ConstValue=Reducing factor - Ghat area
+Cell C72: ConstValue=0.1
+Cell D72: ConstValue=Net Ghat area to be affected since part of it gets submerged during rains.
+Cell A73: ConstValue=22
+Cell B73: ConstValue=Dwell time at Ghats
+Cell C73: ConstValue=35
+Cell D73: ConstValue=mins
+Cell E73: ConstValue=(37 mins in Prayagraj - IIMA Report)
+
+=================== SHEET: Inbound traffic ===================
+Cell A1: ConstValue=A. Assumptions
+Cell A2: ConstValue=1
+Cell B2: ConstValue=Expected no. of pilgrims inlcuding PL
+Cell C2: Formula==Assumptions!C8 | Value=88000000
+Cell A3: ConstValue=2
+Cell B3: ConstValue=Peak day footfall
+Cell C3: Formula==Assumptions!C9 | Value=0.17
+Cell D3: ConstValue=(Derived from Prayagraj as base, 65 Cr total footfall and peak day was ~6cr on a peak day)
+Cell C4: Formula==C2*C3 | Value=14960000.000000002
+Cell A5: ConstValue=3
+Cell B5: ConstValue=Modal Split
+Cell B6: ConstValue=Train
+Cell C6: Formula==Assumptions!C13 | Value=0.1
+Cell B7: ConstValue=Air
+Cell C7: Formula==Assumptions!C14 | Value=0.001
+Cell E7: ConstValue=Occupancy
+Cell F7: ConstValue=No.s
+Cell K7: ConstValue=Train
+Cell L7: ConstValue=4-5 Cr
+Cell B8: ConstValue=Buses
+Cell C8: Formula==Assumptions!C15 | Value=0.365
+Cell E8: ConstValue=Bus Occupancy
+Cell F8: Formula==Assumptions!E15 | Value=50
+Cell G8: ConstValue=pax
+Cell K8: ConstValue=Air
+Cell L8: ConstValue=6 lakh
+Cell B9: ConstValue=Cars
+Cell C9: Formula==Assumptions!C16 | Value=0.444
+Cell E9: ConstValue=Car
+Cell F9: Formula==Assumptions!E16 | Value=6
+Cell G9: ConstValue=pax
+Cell B10: ConstValue=2W
+Cell C10: Formula==Assumptions!C17 | Value=0.05
+Cell E10: ConstValue=2W
+Cell F10: Formula==Assumptions!E17 | Value=2
+Cell G10: ConstValue=Pax
+Cell B11: ConstValue=Walk
+Cell C11: Formula==Assumptions!C18 | Value=0.04
+Cell E11: ConstValue=Train
+Cell F11: Formula==Assumptions!E13 | Value=6000
+Cell G11: ConstValue=Pax
+Cell B12: ConstValue=Total
+Cell C12: Formula==SUM(C6:C11) | Value=1
+Cell E12: ConstValue=Air
+Cell F12: Formula==Assumptions!E14 | Value=150
+Cell G12: ConstValue=Pax
+Cell A13: ConstValue=4
+Cell B13: ConstValue=Arrival Window
+Cell C13: Formula==Assumptions!C22 | Value=8
+Cell D13: ConstValue=Hrs
+Cell E13: ConstValue=Auto
+Cell F13: Formula==Assumptions!E30 | Value=3
+Cell G13: ConstValue=pax
+Cell A14: ConstValue=5
+Cell B14: ConstValue=Peak Hour Share
+Cell C14: Formula==Assumptions!C24 | Value=0.06249999999999999
+Cell A15: ConstValue=6
+Cell B15: ConstValue=Dwell/Turnaround time
+Cell C15: Formula==Assumptions!C23 | Value=8
+Cell D15: ConstValue=Hrs
+Cell F15: ConstValue=Local shuttle
+Cell G15: ConstValue=7
+Cell I15: ConstValue=Tractor/Sumo/ etc
+Cell F16: ConstValue=Daily Capacity = Numbers of operational hours X Hourly flow
+Cell A17: ConstValue=B. Peak day people by Mode
+Cell G17: ConstValue=Concurrent load=Arrival rate per hour×Average dwell time (in hours)
+Cell B18: ConstValue=Mode
+Cell C18: ConstValue=PPD
+Cell D18: ConstValue=No. of vehicles per day
+Cell B19: ConstValue=Train
+Cell C19: Formula==$C$4*C6 | Value=1496000.0000000002
+Cell D19: Formula==C19/F11 | Value=249.33333333333337
+Cell B20: ConstValue=Air
+Cell C20: Formula==$C$4*C7 | Value=14960.000000000002
+Cell D20: Formula==C20/F12 | Value=99.73333333333335
+Cell B21: ConstValue=Buses
+Cell C21: Formula==$C$4*C8 | Value=5460400.000000001
+Cell D21: Formula==C21/F8 | Value=109208.00000000001
+Cell B22: ConstValue=Cars
+Cell C22: Formula==$C$4*C9 | Value=6642240.000000001
+Cell D22: Formula==C22/F9 | Value=1107040.0000000002
+Cell B23: ConstValue=2W
+Cell C23: Formula==$C$4*C10 | Value=748000.0000000001
+Cell D23: Formula==C23/F10 | Value=374000.00000000006
+Cell B24: ConstValue=Walk
+Cell C24: Formula==$C$4*C11 | Value=598400.0000000001
+Cell D24: Formula==C24/7 | Value=85485.7142857143
+Cell D25: Formula==SUM(D19:D24)-D24 | Value=1590597.066666667
+Cell A26: ConstValue=C.  Peak-hour people (single busiest hour) and vehicles in that hour
+Cell B27: ConstValue=Peak Hour Total
+Cell C27: Formula==C4*C14 | Value=935000
+Cell B28: ConstValue=Modal Split in peak hour
+Cell D28: ConstValue=No. of units per hour
+Cell B29: ConstValue=Train
+Cell C29: Formula==$C$27*C6 | Value=93500
+Cell D29: Formula==C29/F11 | Value=15.583333333333334
+Cell B30: ConstValue=Air
+Cell C30: Formula==$C$27*C7 | Value=935
+Cell D30: Formula==C30/F12 | Value=6.233333333333333
+Cell B31: ConstValue=Buses
+Cell C31: Formula==$C$27*C8 | Value=341275
+Cell D31: Formula==C31/F8 | Value=6825.5
+Cell B32: ConstValue=Cars
+Cell C32: Formula==$C$27*C9 | Value=415140
+Cell D32: Formula==C32/F9 | Value=69190
+Cell B33: ConstValue=2W
+Cell C33: Formula==$C$27*C10 | Value=46750
+Cell D33: Formula==C33/F10 | Value=23375
+Cell B34: ConstValue=Walk
+Cell C34: Formula==$C$27*C11 | Value=37400
+Cell D34: Formula==C34/G15 | Value=5342.857142857143
+Cell A36: ConstValue=D. Arrival rate per hour
+Cell B37: ConstValue=Arrival window  (T)
+Cell C37: Formula==C13 | Value=8
+Cell D37: ConstValue=Hr
+Cell B38: ConstValue=Cars
+Cell B39: ConstValue=Vehicles per Hour (Peak)
+Cell C39: Formula==D32 | Value=69190
+Cell B40: ConstValue=Concurrent cars present
+Cell C40: Formula==C39*C37 | Value=553520
+Cell D40: ConstValue=(i.e., all cars overlap  worst-case).
+Cell B42: ConstValue=2W
+Cell F42: ConstValue=Concurrent vehicles (with Dwell time T) = Arrivals_per_hour × T
+Cell B43: ConstValue=Vehicles per Hour (Peak)
+Cell C43: Formula==D33 | Value=23375
+Cell B44: ConstValue=Concurrent 2W present
+Cell C44: Formula==C43*C37 | Value=187000
+Cell B46: ConstValue=Buses
+Cell B47: ConstValue=Vehicles per Hour (Peak)
+Cell C47: Formula==D31 | Value=6825.5
+Cell B48: ConstValue=Concurrent Buses present
+Cell C48: Formula==C47*C37 | Value=54604
+Cell B50: ConstValue=Trains
+Cell B51: ConstValue=Vehicles per Hour (Peak)
+Cell C51: Formula==D29 | Value=15.583333333333334
+Cell B52: ConstValue=Concurrent Buses present
+Cell C52: Formula==C51*C37 | Value=124.66666666666667
+Cell D52: ConstValue=Conversion into buses
+Cell B54: ConstValue=Air
+Cell B55: ConstValue=Vehicles per Hour (Peak)
+Cell C55: Formula==D30 | Value=6.233333333333333
+Cell F55: Formula==C29/F8 | Value=1870
+Cell B56: ConstValue=Concurrent Buses present
+Cell C56: Formula==C55*D30 | Value=38.85444444444445
+Cell B59: ConstValue=Concurrent Pedestrians
+Cell C59: Formula==C34*C37 | Value=299200
+Cell B60: ConstValue=Local vehicle
+Cell C60: Formula==D34*C37 | Value=42742.857142857145
+Cell B62: ConstValue=Total footfall expected at a time
+Cell C62: Formula==(C40*F9)+(F10*C44)+(C48*50)+C59+(C52*3000)+(C56*150) | Value=7104348.166666667
+Cell B63: ConstValue=Concurrent Vehicles
+Cell C63: Formula==C40+C44+C48+C52+C56+C60 | Value=838030.3782539682
+
+=================== SHEET: Internal Traffic ===================
+Cell A1: ConstValue=A. Assumptions (for Pilgrims)
+Cell A2: ConstValue=1
+Cell B2: ConstValue=Expected no. of pilgrims
+Cell C2: Formula=='Inbound traffic'!C2 | Value=88000000
+Cell A3: ConstValue=2
+Cell B3: ConstValue=Peak day footfall
+Cell C3: Formula=='Inbound traffic'!C3 | Value=0.17
+Cell C4: Formula==C2*C3 | Value=14960000.000000002
+Cell B5: ConstValue=Peak hour
+Cell A6: ConstValue=3
+Cell B6: ConstValue=Mode
+Cell C6: ConstValue=Split
+Cell D6: ConstValue=Total pilgrims
+Cell E6: ConstValue=Peak hour
+Cell B7: ConstValue=Shuttle buses
+Cell C7: Formula==Assumptions!C29 | Value=0.5
+Cell D7: Formula==$C$4*C7 | Value=7480000.000000001
+Cell E7: Formula==D7*$C$15 | Value=467500
+Cell B8: ConstValue=Autos/Erickshaws
+Cell C8: Formula==Assumptions!C30 | Value=0.15
+Cell D8: Formula==$C$4*C8 | Value=2244000
+Cell E8: Formula==D8*$C$15 | Value=140249.99999999997
+Cell B9: ConstValue=Taxis/Cars
+Cell C9: Formula==Assumptions!C31 | Value=0.1
+Cell D9: Formula==$C$4*C9 | Value=1496000.0000000002
+Cell E9: Formula==D9*$C$15 | Value=93500
+Cell B10: ConstValue=2W
+Cell C10: Formula==Assumptions!C32 | Value=0.11
+Cell D10: Formula==$C$4*C10 | Value=1645600.0000000002
+Cell E10: Formula==D10*$C$15 | Value=102850
+Cell B11: ConstValue=Pedestrains
+Cell C11: Formula==Assumptions!C33 | Value=0.12
+Cell D11: Formula==$C$4*C11 | Value=1795200.0000000002
+Cell E11: Formula==D11*$C$15 | Value=112200
+Cell B12: ConstValue=Others/Misc.
+Cell C12: Formula==Assumptions!C34 | Value=0.02
+Cell D12: Formula==$C$4*C12 | Value=299200.00000000006
+Cell E12: Formula==D12*$C$15 | Value=18700
+Cell B13: ConstValue=Total
+Cell C13: Formula==SUM(C7:C12) | Value=1
+Cell A14: ConstValue=4
+Cell B14: ConstValue=Arrival Window
+Cell C14: Formula==Assumptions!C22 | Value=8
+Cell A15: ConstValue=5
+Cell B15: ConstValue=Peak Hour Share including surge
+Cell C15: Formula=='Inbound traffic'!C14 | Value=0.06249999999999999
+Cell A16: ConstValue=6
+Cell B16: ConstValue=Dwell/Turnaround time
+Cell C16: Formula==Assumptions!C23 | Value=8
+Cell A18: ConstValue=B.
+Cell B18: ConstValue=Vehicles per hour
+Cell C18: ConstValue=No.s
+Cell E18: ConstValue=Concurrent vehicle presence
+Cell G18: ConstValue=Concurrent time
+(in Hrs)
+Cell B19: ConstValue=Shuttle buses
+Cell C19: Formula==E7/'Inbound traffic'!F8 | Value=9350
+Cell E19: ConstValue=Shuttle buses
+Cell F19: Formula==C19*G19 | Value=18700
+Cell G19: ConstValue=2
+Cell I19: Formula==F19*0.4 | Value=7480
+Cell B20: ConstValue=Autos/Erickshaws
+Cell C20: Formula==E8/'Inbound traffic'!F13 | Value=46749.99999999999
+Cell E20: ConstValue=Autos/Erickshaws
+Cell F20: Formula==C20*G20 | Value=70124.99999999999
+Cell G20: Formula==Assumptions!C39 | Value=1.5
+Cell B21: ConstValue=Taxis/Cars
+Cell C21: Formula==E9/'Inbound traffic'!F9 | Value=15583.333333333334
+Cell E21: ConstValue=Taxis/Cars
+Cell F21: Formula==C21*G21 | Value=23375
+Cell G21: Formula==Assumptions!C40 | Value=1.5
+Cell B22: ConstValue=2W
+Cell C22: Formula==E10/'Inbound traffic'!F10 | Value=51425
+Cell E22: ConstValue=2W
+Cell F22: Formula==C22*G22 | Value=77137.5
+Cell G22: Formula==Assumptions!C41 | Value=1.5
+Cell B23: ConstValue=Pedestrains
+Cell C23: ConstValue=-
+Cell E23: ConstValue=Pedestrains
+Cell G23: Formula==Assumptions!C42 | Value=-
+Cell B24: ConstValue=Others/Misc.
+Cell C24: Formula==E12/1 | Value=18700
+Cell E24: ConstValue=Others/Misc.
+Cell F24: Formula==C24*G24 | Value=18700
+Cell G24: Formula==Assumptions!C43 | Value=1
+Cell F25: Formula==SUM(F19:F24) | Value=208037.5
+Cell B26: ConstValue=Total vehicles/hr
+Cell C26: Formula==SUM(C19:C25) | Value=141808.3333333333
+Cell B29: ConstValue=Peak-hour total flows and PCU/hr
+Cell B30: ConstValue=Shuttle buses
+Cell C30: Formula==C19*'Resident Traffic'!F39 | Value=34595
+Cell B31: ConstValue=Autos/Erickshaws
+Cell C31: Formula==C20*'Resident Traffic'!F38 | Value=93499.99999999999
+Cell B32: ConstValue=Taxis/Cars
+Cell C32: Formula==C21*'Resident Traffic'!F37 | Value=15583.333333333334
+Cell B33: ConstValue=2W
+Cell C33: Formula==C22*'Resident Traffic'!F36 | Value=38568.75
+Cell B34: ConstValue=Pedestrains
+Cell C34: ConstValue=0
+Cell B35: ConstValue=Others/Misc.
+Cell C35: Formula==C24*'Resident Traffic'!F37 | Value=18700
+Cell C37: Formula==SUM(C30:C36) | Value=200947.0833333333
+
+=================== SHEET: Resident Traffic ===================
+Cell A1: ConstValue=A. Assumptions (for Residents)
+Cell A2: ConstValue=1
+Cell B2: ConstValue=Total population
+Cell C2: Formula==Assumptions!C46 | Value=2300000
+Cell A3: ConstValue=2
+Cell B3: ConstValue=Residents trip rate
+Cell C4: Formula==Assumptions!C47 | Value=1.29
+Cell D4: ConstValue=trips/person/day
+Cell G4: ConstValue=from CTTP
+Cell A5: ConstValue=3
+Cell B5: ConstValue=Resident activity reduction on peak day
+Cell C5: Formula==Assumptions!C48 | Value=0.4
+Cell B6: ConstValue=2W
+Cell C6: Formula==Assumptions!C54 | Value=0.54
+Cell D6: ConstValue=Most common personal mode in Nashik (≈75% of vehicle ownership). Residents and volunteers rely on 2W for short intra-city trips when public transport is suspended.
+Cell B7: ConstValue=Autos/Erickshaws
+Cell C7: Formula==Assumptions!C55 | Value=0.27
+Cell D7: ConstValue=Flexible, easily available mode replacing regular buses. High use for feeder movement between colonies, parking areas, and local markets.
+Cell B8: ConstValue=Cars/Taxis
+Cell C8: Formula==Assumptions!C56 | Value=0.06
+Cell D8: ConstValue=minimal due to parking restrictions and congestion control near core zones. Used mainly by officials, staff, and emergency services.
+Cell B9: ConstValue=walk
+Cell C9: Formula==Assumptions!C57 | Value=0.11
+Cell D9: ConstValue=ncreased share because many residents avoid vehicles near restricted areas and prefer walking for short, intra-ward access.
+Cell B10: ConstValue=Others
+Cell C10: Formula==Assumptions!C58 | Value=0.02
+Cell D10: ConstValue=Essential movement for sanitation, police, medical, and supply vehicles retained within city limits.
+Cell B11: ConstValue=Total  trip
+Cell C11: Formula==C4*C5*C2 | Value=1186800
+Cell B12: ConstValue=Operational hour
+Cell C12: Formula==Assumptions!C50 | Value=14
+Cell D13: ConstValue=Daily Capacity = Numbers of operational hours X Hourly flow
+Cell B15: ConstValue=Peak hour
+Cell C15: Formula==Assumptions!C51 | Value=0.07142857142857142
+Cell B16: ConstValue=Resident persons during peak hour
+Cell C16: Formula==C11*C15 | Value=84771.42857142857
+Cell C17: ConstValue=Persons/hr
+Cell B19: ConstValue=2W
+Cell C19: Formula==C6*$C$16 | Value=45776.57142857143
+Cell B20: ConstValue=Autos/Erickshaws
+Cell C20: Formula==C7*$C$16 | Value=22888.285714285714
+Cell B21: ConstValue=Cars/Taxis
+Cell C21: Formula==C8*$C$16 | Value=5086.285714285714
+Cell B22: ConstValue=walk
+Cell C22: Formula==C9*$C$16 | Value=9324.857142857143
+Cell B23: ConstValue=Others
+Cell C23: Formula==C10*$C$16 | Value=1695.4285714285713
+Cell C24: Formula==SUM(C19:C23) | Value=84771.42857142857
+Cell B25: ConstValue=Vehicles/Hr
+Cell D25: ConstValue=Concurrent load
+Cell B26: ConstValue=2W
+Cell C26: Formula==C19/'Inbound traffic'!F10 | Value=22888.285714285714
+Cell D26: Formula==C26*'Internal Traffic'!$C$16 | Value=183106.2857142857
+Cell B27: ConstValue=Autos/Erickshaws
+Cell C27: Formula==C20/'Inbound traffic'!F13 | Value=7629.428571428572
+Cell D27: Formula==C27*'Internal Traffic'!$C$16 | Value=61035.42857142857
+Cell B28: ConstValue=Cars/Taxis
+Cell C28: Formula==C21/'Inbound traffic'!F9 | Value=847.7142857142857
+Cell D28: Formula==C28*'Internal Traffic'!$C$16 | Value=6781.714285714285
+Cell B29: ConstValue=walk
+Cell C29: ConstValue=-
+Cell D29: ConstValue=-
+Cell B30: ConstValue=Others
+Cell C30: Formula==C23/1 | Value=1695.4285714285713
+Cell D30: Formula==C30*'Internal Traffic'!$C$16 | Value=13563.42857142857
+Cell C31: Formula==SUM(C26:C30) | Value=33060.857142857145
+Cell B32: ConstValue=Total concurrent load
+Cell D32: Formula==SUM(D26:D31) | Value=264486.85714285716
+Cell B33: ConstValue=Concurrent
+Cell B35: ConstValue=Resident PCU/hr:
+Cell E35: ConstValue=PCU as per IRC-106
+Cell G35: ConstValue=(for slow moving Traffic)
+Cell B36: ConstValue=2W
+Cell C36: Formula==C26*F36 | Value=17166.214285714286
+Cell E36: ConstValue=2W
+Cell F36: ConstValue=0.75
+Cell B37: ConstValue=Autos/Erickshaws
+Cell C37: Formula==C27*F38 | Value=15258.857142857143
+Cell E37: ConstValue=Car/Taxi
+Cell F37: ConstValue=1
+Cell B38: ConstValue=Cars/Taxis
+Cell C38: Formula==C28*F37 | Value=847.7142857142857
+Cell E38: ConstValue=Auto
+Cell F38: ConstValue=2
+Cell B39: ConstValue=walk
+Cell C39: ConstValue=-
+Cell E39: ConstValue=Bus
+Cell F39: ConstValue=3.7
+Cell B40: ConstValue=Others
+Cell C40: Formula==C30*F37 | Value=1695.4285714285713
+Cell C42: Formula==SUM(C36:C41) | Value=34968.21428571428
+Cell B44: ConstValue=Concurrent vehicle presence
+Cell D44: ConstValue=Concurrent time in hrs
+Cell B45: ConstValue=Autos/Erickshaws
+Cell C45: Formula==C37*D45 | Value=30517.714285714286
+Cell D45: ConstValue=2
+Cell B46: ConstValue=Taxis/Cars
+Cell C46: Formula==C38*D46 | Value=1695.4285714285713
+Cell D46: ConstValue=2
+Cell B47: ConstValue=2W
+Cell C47: Formula==C36*D47 | Value=34332.42857142857
+Cell D47: ConstValue=2
+Cell B48: ConstValue=Pedestrains
+Cell C48: ConstValue=-
+Cell D48: ConstValue=-
+Cell B49: ConstValue=Others/Misc.
+Cell C49: Formula==C40*D49 | Value=1695.4285714285713
+Cell D49: ConstValue=1
+Cell C50: Formula==SUM(C45:C49) | Value=68241
+
+=================== SHEET: Combined ===================
+Cell A1: ConstValue=Peak-hour total flows and PCU/hr
+Cell A2: ConstValue=Total motorised vehicles/hr
+Cell B2: Formula=='Resident Traffic'!C31+'Internal Traffic'!C26 | Value=174869.19047619047
+Cell C2: ConstValue=Veh/hr
+Cell D2: ConstValue=(Resident+Pilgrims)
+Cell H2: ConstValue=Combined PCU/Hr (Resident+Pilgrim)
+Cell A3: ConstValue=Cobined PCU/hr (Resident+Pilgrims)
+Cell B3: Formula=='Internal Traffic'!C37+'Resident Traffic'!C42 | Value=235915.2976190476
+Cell H3: ConstValue=Shuttle Buses
+Cell I3: Formula=='Internal Traffic'!C30 | Value=34595
+Cell A4: ConstValue=Lane equivalents (1,800 PCU/lane/hr)
+Cell B4: Formula==Combined!B3/1800 | Value=131.0640542328042
+Cell C4: ConstValue=Lanes
+Cell D4: Formula==B4*3.5 | Value=458.72418981481474
+Cell H4: ConstValue=Autos/Erickshaws
+Cell I4: Formula=='Internal Traffic'!C31+'Resident Traffic'!C37 | Value=108758.85714285713
+Cell H5: ConstValue=Taxis/Cars
+Cell I5: Formula=='Internal Traffic'!C32+'Resident Traffic'!C38 | Value=16431.04761904762
+Cell A6: ConstValue=Concurrent vehicles present
+Cell H6: ConstValue=2W
+Cell I6: Formula=='Internal Traffic'!C33+'Resident Traffic'!C36 | Value=55734.96428571429
+Cell H7: ConstValue=Others/Misc.
+Cell I7: Formula=='Internal Traffic'!C35+'Resident Traffic'!C49 | Value=20395.428571428572
+Cell A8: ConstValue=Pilgrim Vehicles present
+Cell B8: Formula=='Internal Traffic'!F25 | Value=208037.5
+Cell I8: Formula==SUM(I3:I7) | Value=235915.2976190476
+Cell A9: ConstValue=Resident Vehicles present
+Cell B9: Formula=='Resident Traffic'!C50 | Value=68241
+Cell A11: ConstValue=Total Concurrent Vehciles (instant stock)
+Cell B11: Formula==B8+B9 | Value=276278.5
+Cell C11: ConstValue=vehciles
+Cell A13: ConstValue=Parked (long-stay) vs Circulating (in movement)
+Cell H13: Formula==3.5*6 | Value=21
+Cell A14: ConstValue=Assuming resident parked vehicle at a time
+Cell B14: Formula==Assumptions!C68 | Value=0.3
+Cell A15: ConstValue=Assuming Pilgrim's vehicl parked at a time
+Cell B15: Formula==Assumptions!C69 | Value=0.1
+Cell A17: ConstValue=Effective resident vehicle in circulation
+Cell B17: Formula==B9*(1-B15) | Value=61416.9
+Cell A18: ConstValue=Effective Pilgrim vehicle in circulation
+Cell B18: Formula==B8*(1-B15) | Value=187233.75
+Cell A20: ConstValue=Total vehicles in circulation
+Cell B20: Formula==SUM(B17:B19) | Value=248650.65
+Cell C20: ConstValue=vehicles circulated internally
+
+=================== SHEET: Parking ===================
+Cell A1: ConstValue=Outer Parking
+Cell J1: ConstValue=ECS as per IRC: 012
+Cell A2: ConstValue=Total inbound Traffic mode-wise (Concurrent load)
+Cell A3: ConstValue=Dwell time
+Cell B3: Formula==Assumptions!C23 | Value=8
+Cell J3: ConstValue=Auto
+Cell K3: ConstValue=0.5
+Cell A4: ConstValue=Mode
+Cell B4: ConstValue=No. of units
+Cell C4: ConstValue=ECS Equivalent (Required)
+Cell D4: ConstValue=Additional ECS
+(Required for Shuttle, IPT etc.)
+Cell E4: ConstValue=Total ECS Required
+Cell J4: ConstValue=Bus
+Cell K4: ConstValue=2.5
+Cell A5: ConstValue=Buses
+Cell B5: Formula=='Inbound traffic'!C48 | Value=54604
+Cell C5: Formula==B5*K4 | Value=136510
+Cell D5: Formula==C22 | Value=11687.5
+Cell E5: Formula==C5+D5 | Value=148197.5
+Cell J5: ConstValue=Car
+Cell K5: ConstValue=1
+Cell A6: ConstValue=Cars
+Cell B6: Formula=='Inbound traffic'!C40 | Value=553520
+Cell C6: Formula==B6*K5 | Value=553520
+Cell D6: Formula==C24 | Value=5843.749999999998
+Cell E6: Formula==C6+D6 | Value=559363.75
+Cell J6: ConstValue=2W
+Cell K6: ConstValue=0.25
+Cell A7: ConstValue=2W
+Cell B7: Formula=='Inbound traffic'!C44 | Value=187000
+Cell C7: Formula==B7*K6 | Value=46750
+Cell D7: Formula==C25 | Value=3214.0625
+Cell E7: Formula==C7+D7 | Value=49964.0625
+Cell A8: ConstValue=Autos
+Cell B8: ConstValue=0
+Cell C8: ConstValue=0
+Cell D8: Formula==C23 | Value=2921.874999999999
+Cell E8: Formula==C8+D8 | Value=2921.874999999999
+Cell I8: ConstValue=Parking Provided (Outer)
+Cell K8: ConstValue=Area (in sqm)
+Cell L8: ConstValue=ECS Provided
+Cell A9: ConstValue=Total
+Cell B9: Formula==SUM(B5:B7) | Value=795124
+Cell C9: Formula==SUM(C5:C7) | Value=736780
+Cell D9: Formula==SUM(D5:D8) | Value=23667.1875
+Cell E9: Formula==SUM(E5:E8) | Value=760447.1875
+Cell G9: Formula==E9*23/10000 | Value=1749.02853125
+Cell I9: ConstValue=PWD Parking
+Cell J9: ConstValue=8 no.s
+Cell K9: ConstValue=2127012
+Cell I10: ConstValue=NMC Parking
+Cell J10: ConstValue=8 no.s
+Cell K10: ConstValue=687679
+Cell A11: ConstValue=Parking requirement for internal traffic (Outer parking to Inner Parking)
+Cell A12: ConstValue=Assuming Dwell time as per below:
+Cell A13: ConstValue=Mode
+Cell B13: ConstValue=Dwell Time (in mins)
+Cell C13: ConstValue=Dwell Time in Hrs
+Cell D13: ConstValue=Concurrent vehicles
+Cell E13: ConstValue=Required Bay
+Cell A14: ConstValue=Shuttle Bus
+Cell B14: ConstValue=15
+Cell C14: Formula==B14/60 | Value=0.25
+Cell D14: Formula=='Internal Traffic'!F19 | Value=18700
+Cell E14: Formula==C14*D14 | Value=4675
+Cell A15: ConstValue=Auto / E-Rickshaw
+Cell B15: ConstValue=5
+Cell C15: Formula==B15/60 | Value=0.08333333333333333
+Cell D15: Formula=='Internal Traffic'!F20 | Value=70124.99999999999
+Cell E15: Formula==C15*D15 | Value=5843.749999999998
+Cell A16: ConstValue=Taxi / Car
+Cell B16: ConstValue=5
+Cell C16: Formula==B16/60 | Value=0.08333333333333333
+Cell D16: Formula=='Internal Traffic'!F21 | Value=23375
+Cell E16: Formula==C16*D16 | Value=1947.9166666666665
+Cell A17: ConstValue=2W (short stop)
+Cell B17: ConstValue=10
+Cell C17: Formula==B17/60 | Value=0.16666666666666666
+Cell D17: Formula=='Internal Traffic'!F22 | Value=77137.5
+Cell E17: Formula==C17*D17 | Value=12856.25
+Cell A18: ConstValue=Others
+Cell B18: ConstValue=5
+Cell C18: Formula==B18/60 | Value=0.08333333333333333
+Cell D18: Formula=='Internal Traffic'!F24 | Value=18700
+Cell E18: Formula==C18*D18 | Value=1558.3333333333333
+Cell A19: ConstValue=Total
+Cell E19: Formula==SUM(E14:E18) | Value=26881.249999999996
+Cell A21: ConstValue=Mode
+Cell B21: ConstValue=Required Bay
+Cell C21: ConstValue=ECS required
+Cell A22: ConstValue=Shuttle Bus
+Cell B22: Formula==E14 | Value=4675
+Cell C22: Formula==B22*K4 | Value=11687.5
+Cell A23: ConstValue=Auto / E-Rickshaw
+Cell B23: Formula==E15 | Value=5843.749999999998
+Cell C23: Formula==B23*K3 | Value=2921.874999999999
+Cell A24: ConstValue=Taxi / Car
+Cell B24: Formula==E16 | Value=1947.9166666666665
+Cell C24: Formula==B23*K5 | Value=5843.749999999998
+Cell A25: ConstValue=2W (short stop)
+Cell B25: Formula==E17 | Value=12856.25
+Cell C25: Formula==B25*K6 | Value=3214.0625
+Cell A26: ConstValue=Others
+Cell B26: Formula==E18 | Value=1558.3333333333333
+Cell C26: Formula==B26*K5 | Value=1558.3333333333333
+Cell C27: Formula==SUM(C22:C26) | Value=25225.520833333332

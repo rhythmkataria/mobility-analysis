@@ -1,0 +1,46 @@
+# This workflow file was automatically created to deploy your React app to Firebase Hosting.
+# To use this, you'll need to:
+# 1. Add your Firebase Service Account JSON key to your GitHub repository secrets as FIREBASE_SERVICE_ACCOUNT.
+# 2. Update the `projectId` below with your actual Firebase project ID.
+
+name: Deploy to Firebase Hosting on Merge
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build_and_deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+          # If package.json is in the root, remove the next line:
+          cache-dependency-path: './package-lock.json'
+
+      - name: Install Dependencies & Build
+        # If your git repository is initialized inside "Mobility - Analysis" subfolder,
+        # you can remove "cd 'Mobility - Analysis' &&" from the command.
+        run: |
+          if [ -d "Mobility - Analysis" ]; then
+            cd "Mobility - Analysis"
+          fi
+          npm ci
+          npm run build
+
+      - name: Deploy to Firebase Hosting
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: '${{ secrets.GITHUB_TOKEN }}'
+          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT }}'
+          channelId: live
+          projectId: your-firebase-project-id
+          # If your public/dist and firebase.json are inside "Mobility - Analysis", specify it here:
+          entryPoint: './Mobility - Analysis'

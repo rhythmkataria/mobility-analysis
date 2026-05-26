@@ -1,0 +1,46 @@
+# This workflow deploys a preview version of your website to Firebase Hosting for Pull Requests.
+# To use this, you'll need to:
+# 1. Add your Firebase Service Account JSON key to your GitHub repository secrets as FIREBASE_SERVICE_ACCOUNT.
+# 2. Update the `projectId` below with your actual Firebase project ID.
+
+name: Deploy Preview to Firebase Hosting on PR
+
+on:
+  pull_request:
+
+permissions:
+  checks: write
+  contents: read
+  pull-requests: write
+
+jobs:
+  build_and_preview:
+    if: '${{ github.event.pull_request.head.repo.full_name == github.repository }}'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+          # If package.json is in the root, remove the next line:
+          cache-dependency-path: './package-lock.json'
+
+      - name: Install Dependencies & Build
+        run: |
+          if [ -d "Mobility - Analysis" ]; then
+            cd "Mobility - Analysis"
+          fi
+          npm ci
+          npm run build
+
+      - name: Deploy to Firebase Hosting Preview Channel
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: '${{ secrets.GITHUB_TOKEN }}'
+          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT }}'
+          projectId: your-firebase-project-id
+          entryPoint: './Mobility - Analysis'
